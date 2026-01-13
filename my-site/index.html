@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Запис клієнтів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Запис на процедуру ✨</h1>
+    <p class="subtitle">Будь ласка, заповніть форму</p>
+
+    <form id="bookingForm">
+        <input type="text" name="name" placeholder="Ваше імʼя" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+
+        <select name="service" required>
+            <option value="">Оберіть послугу</option>
+            <option value="Нарощування вій">Нарощування вій</option>
+            <option value="Корекція брів">Корекція брів</option>
+        </select>
+
+        <input type="date" name="date" required>
+
+        <button type="submit">Записатися</button>
+    </form>
+
+    <p id="success"></p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
